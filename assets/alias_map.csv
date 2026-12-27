@@ -1,0 +1,759 @@
+alias,bank_id,canonical_label,alias_type
+0,gloss_7072eafef411f6578b0c,0 (số không),number_alias
+1 tuổi - một tuổi,gloss_f26f55802e7c9219ea8d,1 tuổi,normalized_raw
+"1,000",gloss_ed2e8d4a76cc2ecf0231,một nghìn,normalized_raw
+"1,000,000",gloss_701dfee73bd5dcb2f499,một triệu,normalized_raw
+"1,001",gloss_48639616c4ba151205e5,một ngàn linh một,normalized_raw
+"1,100,000",gloss_12026e1843ca3c0d3f56,1.100.000,normalized_raw
+1.000,gloss_1db6cef61673bf6a73d9,1000 (một nghìn),number_alias
+1.000.000,gloss_b0ef9726bb877a782786,1 000 000 (một triệu),number_alias
+1.001,gloss_48639616c4ba151205e5,một ngàn linh một,normalized_raw
+10 - mười,gloss_03ba98853ae28d8b71ae,mười,normalized_raw
+"10,000",gloss_bdef0c068c13672f6f66,10 000 (mười nghìn),number_alias
+10.000,gloss_bdef0c068c13672f6f66,10 000 (mười nghìn),number_alias
+1000,gloss_1db6cef61673bf6a73d9,1000 (một nghìn),number_alias
+10000,gloss_bdef0c068c13672f6f66,10 000 (mười nghìn),number_alias
+1000000,gloss_b0ef9726bb877a782786,1 000 000 (một triệu),number_alias
+1000000000,gloss_ae6c55d442df407eae27,1 000 000 000 (một tỉ),number_alias
+1001,gloss_48639616c4ba151205e5,một ngàn linh một,normalized_raw
+101,gloss_b69e44ae279104611db7,một trăm linh một,normalized_raw
+1100000,gloss_12026e1843ca3c0d3f56,1.100.000,normalized_raw
+"1100000 - một triệu một trăm ngàn (1,100,000)",gloss_12026e1843ca3c0d3f56,1.100.000,normalized_raw
+2 tuổi - hai tuổi,gloss_a823e44d311a00b68d45,2 tuổi,normalized_raw
+"2,000",gloss_86a19160fdd898d66b89,hai ngàn,normalized_raw
+"2,000,000",gloss_f7de0a24d4cf3c0e93b8,hai triệu,normalized_raw
+2.000,gloss_86a19160fdd898d66b89,hai ngàn,number_alias
+2.000.000,gloss_f7de0a24d4cf3c0e93b8,hai triệu,normalized_raw
+20,gloss_170cc70fbd323c8ecc95,hai mươi,normalized_raw
+"20,000",gloss_b011f27f085a82ca8e51,hai mươi ngàn,normalized_raw
+20.000,gloss_b011f27f085a82ca8e51,hai mươi ngàn,normalized_raw
+200,gloss_10b36a8b029763017e98,hai trăm,normalized_raw
+"200,000",gloss_b305333c15e03f7ab404,hai trăm ngàn,normalized_raw
+200.000,gloss_b305333c15e03f7ab404,hai trăm ngàn,normalized_raw
+2000,gloss_86a19160fdd898d66b89,hai ngàn,normalized_raw
+20000,gloss_b011f27f085a82ca8e51,hai mươi ngàn,normalized_raw
+200000,gloss_b305333c15e03f7ab404,hai trăm ngàn,normalized_raw
+2000000,gloss_f7de0a24d4cf3c0e93b8,hai triệu,normalized_raw
+21,gloss_9e46798b8773605e844f,hai mươi mốt,normalized_raw
+3 tuổi - ba tuổi,gloss_6b82ba4b5c31e309e7ce,3 tuổi,normalized_raw
+4 tuổi - bốn tuổi,gloss_7b58a39a26ccb0f4800d,4 tuổi,normalized_raw
+5 - năm,gloss_7dc30e5eb25b34c8af66,năm (số 5),normalized_raw
+5 tuổi - năm tuổi,gloss_f5d945601b24c2189d5a,5 tuổi,normalized_raw
+5.000,gloss_15bf7354172978c23b90,5000 (năm nghìn),number_alias
+5000,gloss_15bf7354172978c23b90,5000 (năm nghìn),number_alias
+6 - sáu,gloss_31d3861e5c2574d93698,sáu,normalized_raw
+6 tuổi - sáu tuổi,gloss_22e604998fe338df0da4,6 tuổi,normalized_raw
+7 tuổi - bảy tuổi,gloss_ccf9a4784b285282ea7d,7 tuổi,normalized_raw
+70,gloss_8aaea18a05a3fc795504,bảy mươi,normalized_raw
+8 tuổi - tám tuổi,gloss_f6799e8654bbf8afbf03,8 tuổi,normalized_raw
+9 tuổi - chín tuổi,gloss_8414d4f9fc148f840b38,9 tuổi,normalized_raw
+albania (nước albania),gloss_e4b487be1a9d573decf5,albania,merged_source_video
+anh quốc,gloss_7db9e3b34eb4f093183a,anh (nước anh),country_full
+anh ta,gloss_4f6cefe0bdcf4edccf5b,anh trai,vsl_pronoun
+anh ấy,gloss_4f6cefe0bdcf4edccf5b,anh trai,vsl_pronoun
+ba,gloss_e6df6147a5d5f18fb4c3,ba (cha),dialect_synonym
+ba - 3,gloss_5716eb970f8d78d05908,ba (số 3),normalized_raw
+ba tuổi,gloss_6b82ba4b5c31e309e7ce,3 tuổi,normalized_raw
+bao giờ,gloss_42c92ae5bbf900624c48,bao giờ?,vsl_question
+bao nhiêu,gloss_ecb1707ba99fd03cbf8c,bao nhiêu?,vsl_question
+binh sỹ,gloss_b336dbee828a3e78695d,binh sĩ,orthography
+bra xin,gloss_e82a17a0d1dc4306fa13,bra-xin (nước bra-xin),country_short
+bra-xin,gloss_e82a17a0d1dc4306fa13,bra-xin (nước bra-xin),country_short
+braxin,gloss_e82a17a0d1dc4306fa13,bra-xin (nước bra-xin),country_short
+bru nây,gloss_45e9cf0655b0f1acc35a,bru-nây (nước bru-nây),country_short
+bru-nây,gloss_45e9cf0655b0f1acc35a,bru-nây (nước bru-nây),country_short
+brunây,gloss_45e9cf0655b0f1acc35a,bru-nây (nước bru-nây),country_short
+bun ga ri,gloss_f7cb84d3356ba51e22c9,bun-ga-ri (nước bun-ga-ri),country_short
+bun-ga-ri,gloss_f7cb84d3356ba51e22c9,bun-ga-ri (nước bun-ga-ri),country_short
+bungari,gloss_f7cb84d3356ba51e22c9,bun-ga-ri (nước bun-ga-ri),country_short
+bà rịa vũng tàu,gloss_f91e35e14b318958ad42,bà rịa - vũng tàu,normalized_raw
+bà ấy,gloss_97024ea50c0e995efd97,bà,vsl_pronoun
+bàng quang,gloss_324af12bb974b4d5f46b,bọng đái,normalized_raw
+bác sỹ,gloss_29dada7944f2faa9fb29,bác sĩ,orthography
+bánh giày,gloss_2287536c80ee9dbf0303,bánh giầy,orthography
+bánh mỳ,gloss_6abc98341e353ec1e954,bánh mì,orthography
+bê,gloss_b81318df64284c0dbfcf,con bê,classifier_stripped
+bình thuỷ,gloss_30724cb4b6e371512c23,bình thủy,orthography
+bí thư thành uỷ,gloss_750175d20748e4d9f786,bí thư thành ủy,orthography
+bí thư tỉnh uỷ,gloss_2e00d7adb9ef3c7bc3ef,bí thư tỉnh ủy,orthography
+bí thư đảng uỷ,gloss_cfa53f4e58f4359d338f,bí thư đảng ủy,orthography
+bít tết (bò),gloss_9494cd13e6a32a4f8644,bò bít tết,merged_source_video
+bông,gloss_345fe0953c67de47c7a6,hoa,dialect_synonym
+bút xoá,gloss_f7b2a5e08a2ddbfb310d,bút xóa,orthography
+băng la đét,gloss_0f1bfb7823db595924d8,băng-la-đét (nước băng-la-đét),country_short
+băng-la-đét,gloss_0f1bfb7823db595924d8,băng-la-đét (nước băng-la-đét),country_short
+bănglađét,gloss_0f1bfb7823db595924d8,băng-la-đét (nước băng-la-đét),country_short
+bướm,gloss_b8a2ddb321fad88e4b00,con bướm,classifier_stripped
+bạn ấy,gloss_485d37c063b69f3b2009,bạn,vsl_pronoun
+bản lí lịch,gloss_ccecf80d2720bd035fc4,bản lý lịch,orthography
+bảy - 7,gloss_133df7bc08aef6a7910d,bảy,normalized_raw
+bảy mươi - 70,gloss_8aaea18a05a3fc795504,bảy mươi,normalized_raw
+bảy tuổi,gloss_ccf9a4784b285282ea7d,7 tuổi,normalized_raw
+bất thường (1),gloss_37165c6455d783226d11,bất thường,numbered_variant
+bất thường (2),gloss_37165c6455d783226d11,bất thường,numbered_variant
+bệnh down,gloss_fe8402a9e45d3061430a,bệnh đao,normalized_raw
+bệnh lí,gloss_dd47a8aa88ced90191d0,bệnh lý,orthography
+bệnh mù loà,gloss_3220d33c21859d53d832,bệnh mù lòa,orthography
+bệnh phong/cùi,gloss_cff97daf4ed83b2b6698,bệnh phong,normalized_raw
+bệnh phụ khoa - bệnh phụ nữ,gloss_6d034e95cbde07f6a2f3,bệnh phụ khoa,normalized_raw
+bệnh phụ nữ,gloss_6d034e95cbde07f6a2f3,bệnh phụ khoa,normalized_raw
+bệnh thuỷ đậu,gloss_c8b6be6667551bd78abd,bệnh thủy đậu,orthography
+bệnh đao - down,gloss_fe8402a9e45d3061430a,bệnh đao,normalized_raw
+bọng chứa tinh - túi tinh,gloss_593b9917488a037a9d74,bọng chứa tinh,normalized_raw
+bọng đái - bàng quang,gloss_324af12bb974b4d5f46b,bọng đái,normalized_raw
+bốn - 4,gloss_4abff98ceede1271886f,bốn,normalized_raw
+bốn tuổi,gloss_7b58a39a26ccb0f4800d,4 tuổi,normalized_raw
+bộ xử lí,gloss_bed6051bfbe25753180a,bộ xử lý,orthography
+cam pu chia,gloss_305cf9c2edfbaa0ce28d,cam-pu-chia (nước cam-pu-chia),country_short
+cam-pu-chia,gloss_305cf9c2edfbaa0ce28d,cam-pu-chia (nước cam-pu-chia),country_short
+cao quí,gloss_a585b2f540419a09c9db,cao quý,orthography
+cao qúy,gloss_a585b2f540419a09c9db,cao quý,orthography
+centimet,gloss_d0da0f677a761ac6b639,xăng-ti-mét,normalized_raw
+centimet khối,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+centimet vuông,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+cha sứ,gloss_21091f312245c7b8aba1,linh mục,normalized_raw
+chi lê,gloss_65e0043a2d5f08763cb4,chi-lê (nước chi-lê),country_short
+chi-lê,gloss_65e0043a2d5f08763cb4,chi-lê (nước chi-lê),country_short
+chilê,gloss_65e0043a2d5f08763cb4,chi-lê (nước chi-lê),country_short
+chim chích choè,gloss_6dce20d9a1c1ec4076de,chim chích chòe,orthography
+chiên rán,gloss_d60b6addfc3e944df27d,chiên,normalized_raw
+chiên/rán,gloss_d60b6addfc3e944df27d,chiên,normalized_raw
+chiên/rán (1)(2),gloss_d60b6addfc3e944df27d,chiên,normalized_raw
+chiến sỹ,gloss_f2f9d7eddb1690b6e755,chiến sĩ,orthography
+chu kỳ kinh nguyệt,gloss_e3cb2997053c2bf744e8,chu kì kinh nguyệt,orthography
+chung thuỷ,gloss_9d9e7286b51bc9ca3d46,chung thủy,orthography
+chánh án toà án nhân dân tối cao,gloss_7bd02934082d1802d883,chánh án tòa án nhân dân tối cao,orthography
+chìa khoá,gloss_6564c3d5a8d17b94080e,chìa khóa,orthography
+chín - 9,gloss_17d445c47c1267191ee4,chín (số 9),normalized_raw
+chín mươi - 90,gloss_e8f99524df245076571b,chín mươi,normalized_raw
+chín tuổi,gloss_8414d4f9fc148f840b38,9 tuổi,normalized_raw
+chú ( người),gloss_0112ee4a1e1b41fcfb41,chú (người),normalized_raw
+chú ấy,gloss_a2b0713897fe3a022976,chú,vsl_pronoun
+chúng mình,gloss_45814e460143f4eb4a37,chúng tôi (đại từ),vsl_pronoun
+chúng ta,gloss_45814e460143f4eb4a37,chúng tôi (đại từ),vsl_pronoun
+chúng tôi,gloss_45814e460143f4eb4a37,chúng tôi (đại từ),vsl_pronoun
+chúng tôi (2 người) đại từ,gloss_dd159a27392d59dd3436,chúng tôi (2 người) (đại từ),merged_source_video
+chúng tôi (3 người) đại từ,gloss_1f8864f377e6c7554417,chúng tôi (3 người) (đại từ),merged_source_video
+chúng tôi (4 người) đại từ,gloss_97f1f24b8687618b53d0,chúng tôi (4 người) (đại từ),merged_source_video
+chúng tôi (5 người) đại từ,gloss_2831ff3db850d6ebdf9c,chúng tôi (5 người) (đại từ),merged_source_video
+chút,gloss_92baed9a09af5f470093,một ít,common_synonym
+chăm sóc sức khoẻ,gloss_f514a6ff98533f802382,chăm sóc sức khỏe,orthography
+chả ram,gloss_99e4e81e7ad02b57a917,chả giò (chả ram),dialect_synonym
+chắc,gloss_54dd5010468e49503718,chắc chắn,common_synonym
+chị hai,gloss_d37765886cd7b493bb07,chị cả,normalized_raw
+"chị hai, chị cả",gloss_d37765886cd7b493bb07,chị cả,normalized_raw
+chị ấy,gloss_aa7598641b951cb31464,chị,vsl_pronoun
+chồn,gloss_18418e25924144ec0ef9,con chồn,classifier_stripped
+chụp x quang,gloss_21a23f49b5b42cf40cf0,chụp x-quang,hyphen_variant
+chụp xquang,gloss_21a23f49b5b42cf40cf0,chụp x-quang,hyphen_variant
+chủ nhiệm uỷ ban kiểm tra trung ương,gloss_f4a9d308f76ab32f62dc,chủ nhiệm ủy ban kiểm tra trung ương,orthography
+chủ nhà,gloss_f1bfa8c9e977d7b1a19c,gia chủ,common_synonym
+chủ tịch uỷ ban nhân dân,gloss_e8f0c959352b3119cca3,chủ tịch ủy ban nhân dân,orthography
+chủ yếu,gloss_bce3acfdf2fc6de61d85,quan trọng,common_synonym
+chữ kí,gloss_8210a7d6c37c9e1f02cc,chữ ký,orthography
+cm,gloss_d0da0f677a761ac6b639,xăng-ti-mét,normalized_raw
+cm2,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+cm3,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+cm^2,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+cm^3,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+cm²,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+cm³,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+con heo,gloss_0ff985b89c87ff62064f,con lợn (con heo),dialect_synonym
+con nít,gloss_aecbe16af4a35544e3bf,trẻ con,dialect_synonym
+corona,gloss_37cd0f15406de3f8fa6b,covid-19,normalized_raw
+corona - covid19,gloss_37cd0f15406de3f8fa6b,covid-19,normalized_raw
+covid,gloss_37cd0f15406de3f8fa6b,covid-19,normalized_raw
+covid 19,gloss_37cd0f15406de3f8fa6b,covid-19,normalized_raw
+covid19,gloss_37cd0f15406de3f8fa6b,covid-19,normalized_raw
+cu ba,gloss_8c25e808a4a6b992a2ea,cu ba (nước cu ba),country_short
+cua,gloss_23d9d7a117f35f521431,con cua,classifier_stripped
+cung văn hoá,gloss_e7139a7007efe63b6862,cung văn hóa,orthography
+cá chuối,gloss_863305fbe00341d07e11,cá lóc (cá quả),dialect_synonym
+các cậu,gloss_82432bccd85a302b3320,các bạn,vsl_pronoun
+cách,gloss_a6410d8e2747443d485b,phương pháp,common_synonym
+cái,gloss_95571e369dba2c8c7fe6,con cái,classifier_stripped
+cái gì,gloss_0425b21a2c0bcc47701c,cái gì?,vsl_question
+cám ơn,gloss_eefd6fe41500bc558f98,cảm ơn,dialect_synonym
+cáo,gloss_10d73c8a7db2cbe008d8,con cáo,classifier_stripped
+cây trồng,gloss_3488816ab1145e12bc38,cây cối,merged_source_video
+cò,gloss_cb3f712b8a3c29740000,con cò,classifier_stripped
+còn bạn,gloss_19d33358f71a2479c96a,còn bạn?,vsl_question
+có ... không,gloss_c129b7a33663304df108,có … không?,vsl_question
+có ... không?,gloss_c129b7a33663304df108,có … không?,vsl_question
+có không,gloss_c129b7a33663304df108,có … không?,vsl_question
+có … không,gloss_c129b7a33663304df108,có … không?,vsl_question
+có...không,gloss_c129b7a33663304df108,có … không?,vsl_question
+có...không?,gloss_c129b7a33663304df108,có … không?,vsl_question
+cóc,gloss_f71eb53ad9b3e50d007b,con cóc,classifier_stripped
+cô lôm bi a,gloss_2cefdca106d669760ab0,cô-lôm-bi-a (nước cô-lôm-bi-a),country_short
+cô ấy,gloss_9e3696ee09619f51e047,cô,vsl_pronoun
+cô-lôm-bi-a,gloss_2cefdca106d669760ab0,cô-lôm-bi-a (nước cô-lôm-bi-a),country_short
+côlômbia,gloss_2cefdca106d669760ab0,cô-lôm-bi-a (nước cô-lôm-bi-a),country_short
+công ty,gloss_6793ae7831c8ca627745,doanh nghiệp,common_synonym
+cùng / với (giới từ),gloss_f9a701a7de113b519be3,cùng với (giới từ),normalized_raw
+cùng với,gloss_f9a701a7de113b519be3,cùng với (giới từ),normalized_raw
+căng thẳng (1),gloss_ba195ca49a349f4ecf82,căng thẳng,numbered_variant
+căng thẳng (2),gloss_ba195ca49a349f4ecf82,căng thẳng,numbered_variant
+cũng vậy/cũng thế,gloss_5d5f399282a065126b0c,cũng vậy,merged_source_video
+cấp 2,gloss_6da6041a955879c337c8,trường ptcs (cấp 2),common_synonym
+cấp 3,gloss_43ef6578b024dc620051,trường thpt (cấp 3),common_synonym
+cấp ba,gloss_43ef6578b024dc620051,trường thpt (cấp 3),common_synonym
+cấp hai,gloss_6da6041a955879c337c8,trường ptcs (cấp 2),common_synonym
+cấp tính (1),gloss_927e6720d0a2b6216c4d,cấp tính,numbered_variant
+cấp tính (2),gloss_927e6720d0a2b6216c4d,cấp tính,numbered_variant
+cần không,gloss_8486518a23dc3ae1143a,cần không?,vsl_question
+cầu kỳ,gloss_31f7b364fa9a4815326d,cầu kì,orthography
+cậu ấy,gloss_485d37c063b69f3b2009,bạn,vsl_pronoun
+cặp,gloss_3daa3e73a2384e949b41,đôi,normalized_raw
+cọp,gloss_f6a67d5e47330824e864,con cọp,classifier_stripped
+cố tình,gloss_0a3cb19cc138354e2000,cố ý (như cố tình),dialect_synonym
+cố ý ( như cố tình),gloss_0a3cb19cc138354e2000,cố ý (như cố tình),merged_source_video
+cộng hoà,gloss_39113e07ab5a2f1c67ca,cộng hòa,orthography
+cộng hoà séc (nước cộng hoà séc),gloss_04be04838c2ecaeb8a3a,cộng hòa séc (nước cộng hòa séc),orthography
+cộng hòa séc,gloss_04be04838c2ecaeb8a3a,cộng hòa séc (nước cộng hòa séc),country_short
+củ mì,gloss_ec2b0996f3912ed80dad,sắn (củ mì),dialect_synonym
+cừu,gloss_c8ed976fb3c49904addd,con cừu,classifier_stripped
+da ngăm,gloss_bba48d359279cbcf0166,da ngăm (nước da ngăm đen),country_short
+dam,gloss_9d5c6ab5c7a0826982bd,đề-ca-mét,normalized_raw
+dam2,gloss_210925520d563d5edcbc,đề-ca-mét vuông,normalized_raw
+dam^2,gloss_210925520d563d5edcbc,đề-ca-mét vuông,normalized_raw
+dam²,gloss_210925520d563d5edcbc,đề-ca-mét vuông,normalized_raw
+dm,gloss_f565334aaf3655cfe460,đề-xi-mét,normalized_raw
+dm2,gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,normalized_raw
+dm3,gloss_8802d8158951cfdc7157,đề-xi-mét khối,normalized_raw
+dm^2,gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,normalized_raw
+dm^3,gloss_8802d8158951cfdc7157,đề-xi-mét khối,normalized_raw
+dm²,gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,normalized_raw
+dm³,gloss_8802d8158951cfdc7157,đề-xi-mét khối,normalized_raw
+down,gloss_fe8402a9e45d3061430a,bệnh đao,normalized_raw
+dân tộc khơme,gloss_1219c34c5fec9f2a0cc5,dân tộc khơ-me,hyphen_variant
+dê,gloss_73863fa0903356d6669d,con dê,classifier_stripped
+dũng sỹ,gloss_a78ae9631136d4c9f6c3,dũng sĩ,orthography
+dược sỹ,gloss_6290912f24e1560fd14e,dược sĩ,orthography
+dạ con,gloss_6602b7ecdef5028d663a,tử cung,normalized_raw
+dầu hoả,gloss_f718c19611210506079f,dầu hỏa,merged_source_video
+dế,gloss_c251340090ce66e444e8,con dế,classifier_stripped
+dịch nhầy (1),gloss_882bbc8491b56694fccd,dịch nhầy,numbered_variant
+dịch nhầy (2),gloss_882bbc8491b56694fccd,dịch nhầy,numbered_variant
+dựa vào / lệ thuộc,gloss_9c349c97a79c26d597ae,dựa vào,normalized_raw
+em nhỏ,gloss_fb87a7a9810a0090865b,bé (em bé),dialect_synonym
+ghẹ,gloss_0a0f6e52d6e34873eaf2,con ghẹ,classifier_stripped
+giun,gloss_a5764817cab062bf38e9,con giun,classifier_stripped
+già hoá,gloss_2b23f1bd8db31e6fa4e3,già hóa,orthography
+giày ba ta,gloss_4b4b21a4ae5971b050b7,giầy ba ta,orthography
+giày dép,gloss_163dbea8fcf2771cf95d,giầy dép,orthography
+giày thể thao,gloss_a1974150fd5e491fbfdb,giầy thể thao,orthography
+gián,gloss_6aafc8bbc63edca48d16,con gián,classifier_stripped
+giáo sỹ,gloss_f4a4ea6cf7c0f6950267,giáo sĩ,orthography
+giây,gloss_847659076af00a84a647,một giây,unit
+giúp,gloss_6bb4f681dba784f366a3,giúp đỡ,common_synonym
+giầy,gloss_279f16469ba2b5e8f835,giày,orthography
+gì,gloss_0425b21a2c0bcc47701c,cái gì?,vsl_question
+gươm,gloss_6d0fb42fcd4c37ed1431,kiếm (gươm),dialect_synonym
+gấu,gloss_c39c85a6f626eb2e8c73,con gấu,classifier_stripped
+gặp may,gloss_1be0a61205b30ef27638,hên,normalized_raw
+gỏi/nộm,gloss_34622d0c78091d74e732,gỏi,normalized_raw
+ha,gloss_ae75fe25bd5b6a6983fb,héc-ta,normalized_raw
+hai - 2,gloss_955b385bbbbcee711bee,hai,normalized_raw
+hai mươi - 20,gloss_170cc70fbd323c8ecc95,hai mươi,normalized_raw
+hai mươi mốt - 21,gloss_9e46798b8773605e844f,hai mươi mốt,normalized_raw
+hai mươi nghìn,gloss_b011f27f085a82ca8e51,hai mươi ngàn,normalized_raw
+"hai mươi ngàn - 20,000",gloss_b011f27f085a82ca8e51,hai mươi ngàn,normalized_raw
+hai nghìn,gloss_86a19160fdd898d66b89,hai ngàn,normalized_raw
+"hai ngàn - 2,000",gloss_86a19160fdd898d66b89,hai ngàn,normalized_raw
+"hai triệu - 2,000,000",gloss_f7de0a24d4cf3c0e93b8,hai triệu,normalized_raw
+hai trăm - 200,gloss_10b36a8b029763017e98,hai trăm,normalized_raw
+hai trăm nghìn,gloss_b305333c15e03f7ab404,hai trăm ngàn,normalized_raw
+"hai trăm ngàn - 200,000",gloss_b305333c15e03f7ab404,hai trăm ngàn,normalized_raw
+hai tuổi,gloss_a823e44d311a00b68d45,2 tuổi,normalized_raw
+hay,gloss_e7970585c121aa5d9760,hoặc (hay),common_synonym
+hecta,gloss_ae75fe25bd5b6a6983fb,héc-ta,normalized_raw
+hg,gloss_24448d885ef45f69e3bf,héc-tô-gam,normalized_raw
+hm,gloss_12d76b959db3172b5a6f,héc-tô-mét,normalized_raw
+hm2,gloss_7b329a19602066483ea2,héc-tô-mét vuông,normalized_raw
+hm^2,gloss_7b329a19602066483ea2,héc-tô-mét vuông,normalized_raw
+hm²,gloss_7b329a19602066483ea2,héc-tô-mét vuông,normalized_raw
+hoa dã qùy,gloss_be1d57922a5721fa25b9,hoa dã quỳ,orthography
+hoa kì,gloss_ca1482a339c161d997bc,hoa kỳ,orthography
+hoa layơn,gloss_5b18d82b63cdb64aef6d,hoa lay-ơn,hyphen_variant
+hoa thuỷ tiên,gloss_a31f6ab717da180eda68,hoa thủy tiên,orthography
+hoà bình,gloss_a08cbbe7a14e084d5198,hòa bình,orthography
+hoà giải,gloss_ae025a507d8fc1282300,hòa giải,orthography
+hoà nhã,gloss_537965047c5420d781a3,hòa nhã,orthography
+hoà trận,gloss_c398d953c8328a1d3c72,hòa trận,orthography
+hoá học,gloss_daf04f758dae14609082,hóa học,orthography
+hoá đơn,gloss_50cabc6851b705f12339,hóa đơn,orthography
+hoạ (vẽ),gloss_cffa4efc437c40dbc89f,họa (vẽ),orthography
+hoạ sĩ,gloss_f3e05ad4cae24b9e5910,họa sỹ,orthography
+hoạ sỹ,gloss_f3e05ad4cae24b9e5910,họa sỹ,orthography
+hoẵng,gloss_8dba459cc79238b4e95f,con hoẵng,classifier_stripped
+hoặc là,gloss_16be79fcffdf7bed9709,hay là (hoặc là),common_synonym
+hung ga ri,gloss_8fbfa29ad76b654c73ef,hung-ga-ri (nước hung-ga-ri),country_short
+hung-ga-ri,gloss_8fbfa29ad76b654c73ef,hung-ga-ri (nước hung-ga-ri),country_short
+hunggari,gloss_8fbfa29ad76b654c73ef,hung-ga-ri (nước hung-ga-ri),country_short
+hy vọng,gloss_c928757731447e8684b6,hi vọng,orthography
+hàng hóa,gloss_6edfe980f8868017fe8c,vật,common_synonym
+hào phóng,gloss_4cfc8ccff6435d5e94d0,phóng khoáng,normalized_raw
+hàu,gloss_de114243c75d5622c47c,con hàu,classifier_stripped
+héc ta,gloss_ae75fe25bd5b6a6983fb,héc-ta,normalized_raw
+héc tô gam,gloss_24448d885ef45f69e3bf,héc-tô-gam,normalized_raw
+héc tô mét,gloss_12d76b959db3172b5a6f,héc-tô-mét,normalized_raw
+héc tô mét vuông,gloss_7b329a19602066483ea2,héc-tô-mét vuông,normalized_raw
+héc-ta (ha),gloss_ae75fe25bd5b6a6983fb,héc-ta,normalized_raw
+héc-tô-gam (hg),gloss_24448d885ef45f69e3bf,héc-tô-gam,normalized_raw
+héc-tô-mét (hm),gloss_12d76b959db3172b5a6f,héc-tô-mét,normalized_raw
+héc-tô-mét vuông (hm2),gloss_7b329a19602066483ea2,héc-tô-mét vuông,normalized_raw
+héc-tô-mét vuông (hm<sup>2</sup>),gloss_7b329a19602066483ea2,héc-tô-mét vuông,merged_source_video
+hécta,gloss_ae75fe25bd5b6a6983fb,héc-ta,hyphen_variant
+héctôgam,gloss_24448d885ef45f69e3bf,héc-tô-gam,hyphen_variant
+héctômét,gloss_12d76b959db3172b5a6f,héc-tô-mét,hyphen_variant
+héctômét vuông,gloss_7b329a19602066483ea2,héc-tô-mét vuông,hyphen_variant
+hên/gặp may,gloss_1be0a61205b30ef27638,hên,normalized_raw
+hăm doạ,gloss_bb5732c9b0577d34ebe8,hăm dọa,orthography
+hươu,gloss_33bc89fe07044ede1309,con hươu,classifier_stripped
+hến,gloss_3afee4ce383cff1e773f,con hến,classifier_stripped
+họ,gloss_56545a964105d29fbcfb,họ (đại từ),vsl_pronoun
+họa sĩ,gloss_f3e05ad4cae24b9e5910,họa sỹ,orthography
+hội chứng down,gloss_740a2878fa0032acd6e1,hội chứng đao,normalized_raw
+hội chứng đao - down,gloss_740a2878fa0032acd6e1,hội chứng đao,normalized_raw
+hội hoạ,gloss_2eb969b12a5dcb1f4d35,hội họa,orthography
+hột,gloss_7e56a3b9a5b420f7f158,hạt,dialect_synonym
+hợp lý,gloss_aee0b0e7580a591893b7,hợp lí,orthography
+hủy,gloss_36dd8a2c2f3ec672b5b6,huỷ,orthography
+hủy diệt,gloss_a65a5b1f3e2552a94044,huỷ diệt,orthography
+i rắc,gloss_efd72440e9886b28d705,i-rắc (nước i-rắc),country_short
+i-rắc,gloss_efd72440e9886b28d705,i-rắc (nước i-rắc),country_short
+irắc,gloss_efd72440e9886b28d705,i-rắc (nước i-rắc),country_short
+italia,gloss_46c805a553b21e11710d,italia (nước italia),country_short
+kg,gloss_35eec674db7d4446500e,ki-lô-gam,unit
+khoai mỳ,gloss_68c9405d707d4a8aeb13,khoai mì,orthography
+khoá (cái khoá),gloss_87a4f40b16ed519fdd3f,khoá (cái khóa),orthography
+khoá cửa,gloss_1ae70d1bcfab84b2cca9,khóa cửa,orthography
+khoá giữ thuyền,gloss_623342a3c638e48e90ac,khóa giữ thuyền,orthography
+khoá kéo,gloss_08cd62449781882372df,khóa kéo,orthography
+khoá quần,gloss_05b82b6f1eacce1c1e15,khóa quần,orthography
+khoả thân,gloss_7516e27aacc8694324ff,khỏa thân,orthography
+khoẻ,gloss_8e0ccbba983e26f4212d,khỏe,orthography
+khách sáo,gloss_4314074ebc0b30361d73,lịch sự,common_synonym
+khánh hoà,gloss_374859b6ec35a699dcad,khánh hòa,orthography
+khóa (cái khóa),gloss_87a4f40b16ed519fdd3f,khoá (cái khóa),orthography
+không ngừng,gloss_6e2285040f7fb3ade6ac,liên tục,common_synonym
+khỉ,gloss_6d66a00da17527307e2c,con khỉ,classifier_stripped
+ki lô gam,gloss_35eec674db7d4446500e,ki-lô-gam,unit
+ki lô mét,gloss_5dc644cbe4f9a54f3810,ki-lô-mét,normalized_raw
+ki lô mét vuông,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+ki-lô-mét (km),gloss_5dc644cbe4f9a54f3810,ki-lô-mét,normalized_raw
+ki-lô-mét vuông (km2),gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+ki-lô-mét vuông (km<sup>2</sup>),gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,merged_source_video
+kilogam,gloss_35eec674db7d4446500e,ki-lô-gam,unit
+kilomet,gloss_5dc644cbe4f9a54f3810,ki-lô-mét,normalized_raw
+kilomet vuông,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+kilôgam,gloss_35eec674db7d4446500e,ki-lô-gam,unit
+kilômét,gloss_5dc644cbe4f9a54f3810,ki-lô-mét,normalized_raw
+kilômét vuông,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+kinh kì,gloss_a03120f363d0cda4c830,kinh kỳ,orthography
+kiên nhẫn,gloss_06e47bf7b7fbd78b0f2e,kiên trì (giống: kiên nhẫn),dialect_synonym
+kiệt,gloss_1a676e0018dba290ff57,hẻm (kiệt),dialect_synonym
+km,gloss_5dc644cbe4f9a54f3810,ki-lô-mét,normalized_raw
+km2,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+km^2,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+km²,gloss_1464d2cdf5c550c0a8d5,ki-lô-mét vuông,normalized_raw
+kì cọ,gloss_40ccd5f8f0b8cee8cecb,kỳ cọ,orthography
+kì nhông,gloss_00ddb1a15b682d449e65,kỳ nhông,orthography
+kì thị,gloss_0d3b00b3fce597bb55e8,kỳ thị,orthography
+kí lô gam,gloss_35eec674db7d4446500e,ki-lô-gam,unit
+kí túc,gloss_4d1a376d9929beddb6ba,ký túc,orthography
+kính chào,gloss_c90db47f835c72d1f5f8,chào,common_synonym
+ký duyệt,gloss_ebfba6b7235395894e27,kí duyệt,orthography
+kĩ năng,gloss_849c7df8d3d89d981981,kỹ năng,orthography
+kĩ năng sống,gloss_b10d17c4e29177a5bbfc,kỹ năng sống,orthography
+kĩ thuật,gloss_95d7f1a431c5070316fd,kỹ thuật,orthography
+kẹt xe/tắc đường,gloss_ecf1105f833b03b98ea5,kẹt xe,normalized_raw
+kết nối / liên kết,gloss_32d022e1e39056d92a40,kết nối,normalized_raw
+kỉ cương,gloss_1872d0637b30d0544c86,kỷ cương,orthography
+kỉ nguyên,gloss_60a01653a35945204051,kỷ nguyên,orthography
+kỉ vật,gloss_aa413eb9bd8a7014ba92,kỷ vật,orthography
+kỉ yếu,gloss_3f36e4a4db65f427b485,kỷ yếu,orthography
+kỳ diệu,gloss_e50e57b63cdea18ac99d,kì diệu,orthography
+kỳ lạ,gloss_c7b8b4005873ef2e46a2,kì lạ,orthography
+lao lí,gloss_eb9a55a1fc9b60cf4056,lao lý,orthography
+laptop,gloss_c1e2ede0c2cb7324fd13,máy tính (laptop),common_synonym
+linh mục / cha sứ,gloss_21091f312245c7b8aba1,linh mục,normalized_raw
+liệt sỹ,gloss_fc50acc391db40f3ea91,liệt sĩ,orthography
+luôn luôn,gloss_6e2285040f7fb3ade6ac,liên tục,common_synonym
+luỹ tre,gloss_da7dbfe6bc11802e0b85,lũy tre,orthography
+là gì,gloss_c37eb8ef9595c57a054e,là gì?,vsl_question
+lái tàu hoả,gloss_a64b19ae2dd8fe0e33d2,lái tàu hỏa,orthography
+lão hoá,gloss_8c7a33bee5c8e37be592,lão hóa,orthography
+lưu kí,gloss_737cd05e821d4b9f717a,lưu ký,orthography
+lươn,gloss_8df0a8988510b4bec2dc,con lươn,classifier_stripped
+lễ hội hoá trang,gloss_ed2ef1184d32943b38a0,lễ hội hóa trang,orthography
+lễ nô en,gloss_3e42a337fa2401db43d5,lễ nô-en,hyphen_variant
+lễ nôen,gloss_3e42a337fa2401db43d5,lễ nô-en,hyphen_variant
+lệ thuộc,gloss_9c349c97a79c26d597ae,dựa vào,normalized_raw
+lớn hơn 1 (toán học),gloss_7d6b0336c2925e4fd5ba,lớn hơn (toán học),numbered_variant
+lớn hơn 2 (toán học),gloss_7d6b0336c2925e4fd5ba,lớn hơn (toán học),numbered_variant
+m2,gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+m3,gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+m^2,gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+m^3,gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+ma qủy,gloss_e6b8337eea80e929e283,ma quỷ,orthography
+ma tuý,gloss_baabdedf16a41cdefbc0,ma túy,orthography
+macao,gloss_d9c3840ce376645a0e40,ma cao,merged_source_video
+mexico,gloss_114e946432b060c956d4,mexico (nước mexico),country_short
+mi li mét,gloss_cd884b0526708e384a0d,mi-li-mét,normalized_raw
+mi-li-mét (mm),gloss_cd884b0526708e384a0d,mi-li-mét,normalized_raw
+milimet,gloss_cd884b0526708e384a0d,mi-li-mét,normalized_raw
+milimét,gloss_cd884b0526708e384a0d,mi-li-mét,hyphen_variant
+minh họa,gloss_a70d63cfd33d5c951c97,minh hoạ,orthography
+miến điện (nước mi-an-ma),gloss_ec2954835d8849a227a0,miến điện,merged_source_video
+miền bắc,gloss_70cb7bbbad272cf7de9d,phía bắc,common_synonym
+miền đông,gloss_e6536c55e1598ecae7ed,phương đông,common_synonym
+mm,gloss_cd884b0526708e384a0d,mi-li-mét,normalized_raw
+muối i ốt,gloss_273772d771194ce5089a,muối i-ốt,hyphen_variant
+muối iốt,gloss_273772d771194ce5089a,muối i-ốt,hyphen_variant
+muốn không,gloss_34de3841953adc68dcbb,muốn không?,vsl_question
+m²,gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+m³,gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+máy điều hoà,gloss_4ba70ec2f4424cc3c803,máy điều hòa,orthography
+mã hoá,gloss_5d45745fd7b3a2fb8d51,mã hóa,orthography
+mã lai,gloss_9a7f10e327f9029b1926,mã lai (nước ma-lai-xi-a),country_short
+mét (m),gloss_743091089f594ff74fdd,mét,normalized_raw
+mét khối (m3),gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+mét khối (m<sup>3</sup>),gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+mét khối (m³),gloss_3205ebb35a4ab80c3ea9,mét khối,normalized_raw
+mét vuông (m2),gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+mét vuông (m<sup>2</sup>),gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+mét vuông (m²),gloss_a5fdd2621e7d207e8584,mét vuông,normalized_raw
+môn kỹ thuật,gloss_3867a4c1e0805c7d530d,môn kĩ thuật,orthography
+môn mỹ thuật,gloss_7d08b95703781661036c,môn mĩ thuật,orthography
+môn địa lí,gloss_2fd639d6f92c532f179d,môn địa lý,orthography
+mĩ quan,gloss_7f284f27fed5bc8cc812,mỹ quan,orthography
+mướn,gloss_29be849ece592cc51a9b,thuê (mướn),dialect_synonym
+mười nghìn,gloss_bdef0c068c13672f6f66,10 000 (mười nghìn),number_alias
+mười ngàn,gloss_bdef0c068c13672f6f66,10 000 (mười nghìn),number_alias
+mạnh dạn,gloss_8947addf44a47e7c03c4,mạnh bạo (giống: mạnh dạn),dialect_synonym
+mấy giờ,gloss_794085a7bff341788a9d,mấy giờ?,vsl_question
+mền,gloss_1b3cd3e308f96082995f,chăn (mền),dialect_synonym
+mệt không,gloss_df317f4876e0ec0778c5,mệt không?,vsl_question
+mồ côi cha mẹ,gloss_c648dd2091d2566dffcf,mồ côi,merged_source_video
+một - 1,gloss_6268d99cd62b2d046f40,một,normalized_raw
+một chút,gloss_92baed9a09af5f470093,một ít,common_synonym
+một cặp,gloss_356cf11feed747c5d4e5,một đôi,merged_source_video
+"một nghìn - 1,000",gloss_ed2e8d4a76cc2ecf0231,một nghìn,normalized_raw
+một ngàn,gloss_ed2e8d4a76cc2ecf0231,một nghìn,normalized_raw
+"một ngàn linh một - 1,001",gloss_48639616c4ba151205e5,một ngàn linh một,normalized_raw
+"một triệu - 1,000,000",gloss_701dfee73bd5dcb2f499,một triệu,normalized_raw
+một triệu một trăm nghìn,gloss_77864a82185cda5bd661,một triệu một trăm ngàn,normalized_raw
+"một triệu một trăm ngàn - 1,100,000",gloss_77864a82185cda5bd661,một triệu một trăm ngàn,normalized_raw
+một trăm - 100,gloss_ee20dbb2e3ca178451ca,một trăm,normalized_raw
+một trăm linh một - 101,gloss_b69e44ae279104611db7,một trăm linh một,normalized_raw
+một trăm lẻ một,gloss_b69e44ae279104611db7,một trăm linh một,normalized_raw
+một tuổi,gloss_f26f55802e7c9219ea8d,1 tuổi,normalized_raw
+một tỉ,gloss_ae6c55d442df407eae27,1 000 000 000 (một tỉ),number_alias
+một tỷ,gloss_ae6c55d442df407eae27,1 000 000 000 (một tỉ),number_alias
+một ít/ một chút,gloss_92baed9a09af5f470093,một ít,normalized_raw
+mỳ chính (bột ngọt),gloss_5c9b8f24bbcfdca5f46d,mì chính (bột ngọt),orthography
+mỳ tôm,gloss_e6aa351546e985476fad,mì tôm,merged_source_video
+mỳ vằn thắn,gloss_1b4b241328002341caa6,mì vằn thắn,merged_source_video
+mỳ ý,gloss_9ba450ff6bea537695fe,mì ý,merged_source_video
+nghệ sỹ,gloss_43a15e45c8f8f7fd8243,nghệ sĩ,orthography
+nghị sỹ,gloss_de389c59815134bde47d,nghị sĩ,orthography
+ngày ngôn ngữ ký hiệu quốc tế 23/9,gloss_00f8822792a0b466bd91,ngày ngôn ngữ kí hiệu quốc tế 23/9,orthography
+ngày thương bình liệt sỹ 27/7,gloss_87cdb79f327870db05b3,ngày thương bình liệt sĩ 27/7,orthography
+ngân qũy,gloss_19ddcbffe18523f0cb9b,ngân quỹ,orthography
+ngôn ngữ ký hiệu,gloss_4db7ef983bbf42c72917,ngôn ngữ kí hiệu,orthography
+ngại ngùng / rụt rè / nhút nhát,gloss_d5f996318db196f50f42,ngại ngùng,normalized_raw
+nhuỵ,gloss_ac0064f310bc56546d86,nhụy,orthography
+nhuỵ hoa,gloss_fe4bc46b7ebc501bdfd5,nhụy hoa,orthography
+nhà văn hoá,gloss_4e0f8022a582a032fde7,nhà văn hóa,orthography
+nhân cách hóa,gloss_e5e8a7deb607af4371df,nhân cách hoá,orthography
+nhím,gloss_710c8e95bf2a4ed1e3dc,con nhím,classifier_stripped
+như thế nào,gloss_77d5f8826fd325ccb6c2,thế nào?,vsl_question
+nhạc sỹ,gloss_1f3e98805c738d23b308,nhạc sĩ,orthography
+nhật,gloss_564469e47b5831c2158f,nhật (nước nhật),country_short
+nhện,gloss_5ac4ce87736684f0dde6,con nhện,classifier_stripped
+nhỏ/ nhỏ bé,gloss_30a100632402adbcb3ad,nhỏ bé,normalized_raw
+náo động,gloss_0d0c78764e980f0b2193,náo nhiệt,normalized_raw
+"náo động, náo nhiệt",gloss_0d0c78764e980f0b2193,náo nhiệt,normalized_raw
+nên không,gloss_c0b2a7bee2a5d817dd00,nên không?,vsl_question
+"nóng ( ăn uống, cơ thể )",gloss_d9adcd6509da728f78ea,"nóng (ăn uống, cơ thể)",normalized_raw
+năm nghìn,gloss_15bf7354172978c23b90,5000 (năm nghìn),number_alias
+năm ngàn,gloss_15bf7354172978c23b90,5000 (năm nghìn),number_alias
+năm tuổi,gloss_f5d945601b24c2189d5a,5 tuổi,normalized_raw
+nước anh,gloss_7db9e3b34eb4f093183a,anh (nước anh),country_full
+nước bra-xin,gloss_e82a17a0d1dc4306fa13,bra-xin (nước bra-xin),country_full
+nước bru-nây,gloss_45e9cf0655b0f1acc35a,bru-nây (nước bru-nây),country_full
+nước bun-ga-ri,gloss_f7cb84d3356ba51e22c9,bun-ga-ri (nước bun-ga-ri),country_full
+nước băng-la-đét,gloss_0f1bfb7823db595924d8,băng-la-đét (nước băng-la-đét),country_full
+nước cam-pu-chia,gloss_305cf9c2edfbaa0ce28d,cam-pu-chia (nước cam-pu-chia),country_full
+nước chi-lê,gloss_65e0043a2d5f08763cb4,chi-lê (nước chi-lê),country_full
+nước cu ba,gloss_8c25e808a4a6b992a2ea,cu ba (nước cu ba),country_full
+nước cô-lôm-bi-a,gloss_2cefdca106d669760ab0,cô-lôm-bi-a (nước cô-lôm-bi-a),country_full
+nước cộng hòa séc,gloss_04be04838c2ecaeb8a3a,cộng hòa séc (nước cộng hòa séc),country_full
+nước da ngăm đen,gloss_bba48d359279cbcf0166,da ngăm (nước da ngăm đen),country_full
+nước hung-ga-ri,gloss_8fbfa29ad76b654c73ef,hung-ga-ri (nước hung-ga-ri),country_full
+nước hà lan,gloss_cedc0f0065d2eb1be744,hà lan (nước hà lan),country_full
+nước i-rắc,gloss_efd72440e9886b28d705,i-rắc (nước i-rắc),country_full
+nước italia,gloss_46c805a553b21e11710d,italia (nước italia),country_full
+nước lào,gloss_23fe19acf0fe64bfe3e5,lào (nước lào),country_full
+nước ma-lai-xi-a,gloss_9a7f10e327f9029b1926,mã lai (nước ma-lai-xi-a),country_full
+nước mexico,gloss_114e946432b060c956d4,mexico (nước mexico),country_full
+nước nga,gloss_61098de6f3e2e4e7c6d7,liên bang nga (nước nga),country_full
+nước nhật,gloss_564469e47b5831c2158f,nhật (nước nhật),country_full
+nước pa-ki-xtan,gloss_37d4921b8151cb2e16f3,pa-ki-xtan (nước pa-ki-xtan),country_full
+nước phi-líp-pin,gloss_de53f0ba0a78a4c8bd4d,phi-líp-pin (nước phi-líp-pin),country_full
+nước pê-ru,gloss_2b5b11bd5d49cf1b852a,pê-ru (nước pê-ru),country_full
+nước trung quốc,gloss_0deb0713533754c4309a,trung quốc (nước trung quốc),country_full
+nước ê-ti-ô-pi-a,gloss_ce1659cea08b1af7fef4,ê-ti-ô-pi-a (nước ê-ti-ô-pi-a),country_full
+nước đông timor,gloss_ced6c467d61001554b00,đông timor (nước đông timor),country_full
+nệm,gloss_3a6d4a9e0add76a17d86,đệm (nệm),dialect_synonym
+nộm,gloss_34622d0c78091d74e732,gỏi,normalized_raw
+oa sinh tơn,gloss_7cfb3fb9dc50a2f746bb,oa-sinh-tơn,hyphen_variant
+oasinhtơn,gloss_7cfb3fb9dc50a2f746bb,oa-sinh-tơn,hyphen_variant
+oxy hoá,gloss_204978ab5715c9941c84,oxy hóa,orthography
+pa ki xtan,gloss_37d4921b8151cb2e16f3,pa-ki-xtan (nước pa-ki-xtan),country_short
+pa-ki-xtan,gloss_37d4921b8151cb2e16f3,pa-ki-xtan (nước pa-ki-xtan),country_short
+pakixtan,gloss_37d4921b8151cb2e16f3,pa-ki-xtan (nước pa-ki-xtan),country_short
+phi lí,gloss_53d2cc405660b415729a,phi lý,orthography
+phi líp pin,gloss_de53f0ba0a78a4c8bd4d,phi-líp-pin (nước phi-líp-pin),country_short
+phi-líp-pin,gloss_de53f0ba0a78a4c8bd4d,phi-líp-pin (nước phi-líp-pin),country_short
+philíppin,gloss_de53f0ba0a78a4c8bd4d,phi-líp-pin (nước phi-líp-pin),country_short
+phong tỏa,gloss_44793c11c3cab61a6a43,phong toả,orthography
+pháp lí,gloss_cd0382f412c8d7a8e61c,pháp lý,orthography
+phân huỷ,gloss_7cb5403a671c47b0b473,phân hủy,orthography
+phía đông,gloss_e6536c55e1598ecae7ed,phương đông,common_synonym
+phòng mỹ thuật,gloss_7cf13ae9d806e7a4b74f,phòng mĩ thuật,orthography
+phóng khoáng/hào phóng,gloss_4cfc8ccff6435d5e94d0,phóng khoáng,normalized_raw
+phút,gloss_4b8a7e55ef675a736d4d,một phút,unit
+phải không,gloss_a45cc7bf1b3e6acaa64f,phải không?,vsl_question
+phần mềm đồ hoạ,gloss_0664c3b4ef9ac7384361,phần mềm đồ họa,orthography
+phỏng,gloss_9c4da8bf620cc93397f6,bỏng (phỏng),dialect_synonym
+pi,gloss_ed0133e13de1a20d60e5,π (số pi),unit
+pê ru,gloss_2b5b11bd5d49cf1b852a,pê-ru (nước pê-ru),country_short
+pê-ru,gloss_2b5b11bd5d49cf1b852a,pê-ru (nước pê-ru),country_short
+pêru,gloss_2b5b11bd5d49cf1b852a,pê-ru (nước pê-ru),country_short
+quí giá,gloss_365f7654c6457a4e5fff,quý giá,orthography
+quí hiếm,gloss_b00a5524dced596a4b0e,quý hiếm,orthography
+quý vị,gloss_82432bccd85a302b3320,các bạn,vsl_pronoun
+quản lí,gloss_55dfa39490bd366b451c,quản lý,orthography
+qùy,gloss_a9384f5efbeb94108e3e,quỳ,orthography
+qúy giá,gloss_365f7654c6457a4e5fff,quý giá,orthography
+qúy hiếm,gloss_b00a5524dced596a4b0e,quý hiếm,orthography
+qũy tiết kiệm,gloss_8b42a4ee229e22a9189b,quỹ tiết kiệm,orthography
+qũy tiền tệ quốc tế,gloss_fab2608dd5bdb6c08ef9,quỹ tiền tệ quốc tế,orthography
+qủy,gloss_fdbf1d570774a8ec04d9,quỷ,orthography
+rau mùi,gloss_47680f633894ee85c24d,rau ngò,normalized_raw
+rau ngò/rau mùi,gloss_47680f633894ee85c24d,rau ngò,normalized_raw
+ráp đường sườn hông.,gloss_ee0feb9c10bfbff5b303,ráp đường sườn hông,normalized_raw
+rắn,gloss_66777d989a8c1b0d2140,con rắn,classifier_stripped
+rệp,gloss_debc6bf974d4fe817c74,con rệp,classifier_stripped
+rụt rè,gloss_d5f996318db196f50f42,ngại ngùng,normalized_raw
+say mê,gloss_dbf407dc8acc182e85d4,mê say (như: say mê),dialect_synonym
+sinh lí,gloss_ad1a4d7c30843d89e589,sinh lý,orthography
+sinh viên,gloss_4d743800f5bc6204d3f2,học sinh,common_synonym
+ssli (nhóm phiên dịch ngôn ngữ kí hiệu sài gòn),gloss_626b1cda912a5bcd24dc,ssli (nhóm phiên dịch ngôn ngữ ký hiệu sài gòn),orthography
+sáu tuổi,gloss_22e604998fe338df0da4,6 tuổi,normalized_raw
+sắn (củ mỳ),gloss_ec2b0996f3912ed80dad,sắn (củ mì),orthography
+số hoá,gloss_03ea7f6f7223d050bbd5,số hóa,orthography
+số không,gloss_7072eafef411f6578b0c,0 (số không),number_alias
+số pi,gloss_ed0133e13de1a20d60e5,π (số pi),unit
+sợ không,gloss_7f44e6d3ede24317d11f,sợ không?,vsl_question
+sức khoẻ,gloss_c4c0ee9161cb5950ab20,sức khỏe,orthography
+sức khoẻ sinh sản,gloss_5c896b8980067c8caffd,sức khỏe sinh sản,orthography
+sỹ diện,gloss_fe7262e336a265c6704e,sĩ diện,orthography
+sỹ quan,gloss_3212e3711ccdbaeab9a0,sĩ quan,orthography
+ta,gloss_58c00428a6d006ab2099,mình,vsl_pronoun
+tay chân sạch,gloss_2ed5c2d188c7aa95d840,tay chân sạch sẽ,merged_source_video
+thanh hoá,gloss_286e0ab89d93cad7b489,thanh hóa,orthography
+thi học kì,gloss_a6f56251ddd3841dc0c4,thi học kỳ,orthography
+thoái hoá cột sống,gloss_f01bd97cd617b97f6da9,thoái hóa cột sống,orthography
+thoả ước,gloss_07edb0270651d48bf58b,thỏa ước,orthography
+thuốc kháng sinh (1),gloss_6c471224193629aeae97,thuốc kháng sinh,numbered_variant
+thuốc kháng sinh (2),gloss_6c471224193629aeae97,thuốc kháng sinh,numbered_variant
+thuỷ chung,gloss_459382f56f9ac5cdad43,thủy chung,orthography
+thuỷ tạ,gloss_59df98139ebee182015f,thủy tạ,orthography
+thuỷ văn,gloss_4a3287c4cd2a1cbf92c3,thủy văn,orthography
+thuỷ điện hoà bình,gloss_4aa02393a4379afe94d6,thủy điện hòa bình,orthography
+thuỷ điện hòa bình,gloss_4aa02393a4379afe94d6,thủy điện hòa bình,orthography
+thánh địa mĩ sơn,gloss_43c8d091352ab37dbe12,thánh địa mỹ sơn,orthography
+thú nhận / đầu thú,gloss_56173523a07f74c14f5e,thú nhận,normalized_raw
+thạc sỹ,gloss_75311db7d3ec030fa7f0,thạc sĩ,orthography
+thần kỳ,gloss_80e797e032430dbca473,thần kì,orthography
+thật,gloss_b64002e3ea5d3b16740b,sự thật,common_synonym
+thế kỉ,gloss_a84b85872b4477a5b631,thế kỷ,orthography
+thỏ,gloss_617d2f22f74a1366ccaf,con thỏ,classifier_stripped
+thổ nhĩ kì,gloss_1736ad7e77414ca81b1c,thổ nhĩ kỳ,orthography
+thời khoá biểu,gloss_1ac5b78366f204d9e3d7,thời khóa biểu,orthography
+thụ lí,gloss_f55e81e302da8685f980,thụ lý,orthography
+thủy điện hoà bình,gloss_4aa02393a4379afe94d6,thủy điện hòa bình,orthography
+thứ ba là...,gloss_d4678767b523b591b0e9,thứ ba là,normalized_raw
+thứ bảy là...,gloss_a913bf332e2a32408586,thứ bảy là,normalized_raw
+thứ chín là...,gloss_e39e724513950ec4e557,thứ chín là,normalized_raw
+thứ hai là...,gloss_8ebf4736ea2b1d8692f0,thứ hai là,normalized_raw
+thứ nhất là...,gloss_c6dda9f8988697c623b2,thứ nhất là,normalized_raw
+thứ sáu là...,gloss_244f3ff9dea0b0cc439f,thứ sáu là,normalized_raw
+thứ tám là...,gloss_71c34a4a0997af9e363c,thứ tám là,normalized_raw
+thứ tư là...,gloss_9b35d8ab85f564c8cca8,thứ tư là,normalized_raw
+tivi,gloss_6143ff309e8767ad9282,ti vi,dialect_synonym
+tiến sỹ,gloss_a3b0230414535dbf9426,tiến sĩ,orthography
+tiền sử bệnh lí,gloss_f60a4aca678411bbb306,tiền sử bệnh lý,orthography
+toà soạn,gloss_2d21cc20ee968adc243e,tòa soạn,orthography
+toà án nhân dân,gloss_c6db762b2e4c691ccb13,tòa án nhân dân,orthography
+toà án nhân dân tối cao,gloss_be735ff49d4481e80558,tòa án nhân dân tối cao,orthography
+toán học,gloss_27571e27686c97e882e9,toán,common_synonym
+toả hương,gloss_adac2483d908535cf38b,tỏa hương,orthography
+tp hcm,gloss_2318de6d10004fd7c4dd,thành phố hồ chí minh,abbrev
+tp.hcm,gloss_2318de6d10004fd7c4dd,thành phố hồ chí minh,abbrev
+tphcm,gloss_2318de6d10004fd7c4dd,thành phố hồ chí minh,abbrev
+tri kỷ,gloss_adf6de95f99a18a4fcd0,tri kỉ,orthography
+trong,gloss_007da2fca4c8fb0a8d4c,bên trong,common_synonym
+truyền hình,gloss_e9193d5e761f6f309ca5,đài truyền hình,common_synonym
+trăn,gloss_6f4f21d6b3f3d17c0468,con trăn,classifier_stripped
+trường thpt ( cấp 3),gloss_43ef6578b024dc620051,trường thpt (cấp 3),normalized_raw
+trầm cảm (1),gloss_a65d6229da1bee67a96e,trầm cảm,numbered_variant
+trầm cảm (2),gloss_a65d6229da1bee67a96e,trầm cảm,numbered_variant
+trẻ con/con nít,gloss_aecbe16af4a35544e3bf,trẻ con,normalized_raw
+trẻ em,gloss_aecbe16af4a35544e3bf,trẻ con,dialect_synonym
+trẻ nhỏ,gloss_aecbe16af4a35544e3bf,trẻ con,dialect_synonym
+trợ giảng,gloss_1372725cf21c1c5f63f3,trợ lý,normalized_raw
+trợ lí,gloss_1372725cf21c1c5f63f3,trợ lý,orthography
+trợ lý / trợ giảng,gloss_1372725cf21c1c5f63f3,trợ lý,normalized_raw
+tuy hoà,gloss_c7eb3693635bae0d7a51,tuy hòa,merged_source_video
+tuỳ chọn,gloss_acafbb5ddd77ff61a9df,tùy chọn,orthography
+tài khoá,gloss_19ce59d039fb7a8dd49d,tài khóa,orthography
+tàu thuỷ,gloss_17a9a05b8174645a3c41,tàu thủy,orthography
+tám tuổi,gloss_f6799e8654bbf8afbf03,8 tuổi,normalized_raw
+tâm lí,gloss_33f7e470e2ad3d5f0e3d,tâm lý,orthography
+tên là gì,gloss_1555010f21ca8d31a02d,tên là gì?,vsl_question
+tìm,gloss_b5b7bb59fb83899894e4,tìm hiểu,common_synonym
+tía,gloss_e6df6147a5d5f18fb4c3,ba (cha),dialect_synonym
+tòa án,gloss_5580c043acde4fd55a1b,toà án,orthography
+tôi,gloss_58c00428a6d006ab2099,mình,vsl_pronoun
+tôm,gloss_ab0801d22cf8b19b5f32,con tôm,classifier_stripped
+túi tinh - bọng chứa tinh,gloss_afe9e6ca95567fd11f17,túi tinh,normalized_raw
+tạo hoá,gloss_4aca08f1bba17d24ba96,tạo hóa,orthography
+tầng,gloss_0d9f223c303822cf32ff,lầu (tầng),dialect_synonym
+tắc đường,gloss_ecf1105f833b03b98ea5,kẹt xe,normalized_raw
+tằm,gloss_7e03b562dab50167bd84,con tằm,classifier_stripped
+tổng kết/bế giảng,gloss_2f123af7bd850b8a298c,tổng kết,normalized_raw
+tủy sống,gloss_e9166cb5a8fed701b14f,tuỷ sống,orthography
+tử cung - dạ con,gloss_6602b7ecdef5028d663a,tử cung,normalized_raw
+tự kỉ,gloss_9a84e00a24972aec037f,tự kỷ,orthography
+u ám ( trời u ám),gloss_e546afe0ee00629e8269,u ám (trời u ám),normalized_raw
+usd,gloss_df58b8796e9cd56b42c2,ngoại tệ,common_synonym
+uỷ ban,gloss_5084d240039833d54894,ủy ban,orthography
+uỷ ban kiểm tra trung ương,gloss_9fdddeaa1af70d48b860,ủy ban kiểm tra trung ương,orthography
+uỷ ban nhân dân,gloss_97dbb87eb0abc1e49f91,ủy ban nhân dân,orthography
+uỷ ban thường vụ quốc hội,gloss_41b59ccdc595e3fba4ed,ủy ban thường vụ quốc hội,orthography
+uỷ quyền,gloss_ab4a9dd882257b51630e,ủy quyền,orthography
+uỷ thác,gloss_fee2d0ae5ee38a4930e6,ủy thác,orthography
+vacxin,gloss_459b80ff64eee0f6ed7c,vắc xin,normalized_raw
+vn,gloss_ad4216a1bfe823a016bd,việt nam,abbrev
+vì sao,gloss_9710b986879f2aa68d8a,vì sao?,vsl_question
+vòi trứng - ống dẫn trứng,gloss_f547f54dd22b1a764aca,vòi trứng,normalized_raw
+vô lý,gloss_ac7e96207e13ec7cd899,vô lí,orthography
+văn hoá,gloss_aadc8d9cd3a09be1db4f,văn hóa,orthography
+vương quốc anh,gloss_7db9e3b34eb4f093183a,anh (nước anh),country_full
+vượn,gloss_f2363a46c31d6060f175,con vượn,classifier_stripped
+vắc - xin,gloss_459b80ff64eee0f6ed7c,vắc xin,normalized_raw
+vắc-xin,gloss_459b80ff64eee0f6ed7c,vắc xin,normalized_raw
+vẹt,gloss_8e4db450c29a9e4e6a9a,con vẹt,classifier_stripped
+vẽ,gloss_cffa4efc437c40dbc89f,họa (vẽ),dialect_synonym
+vốn hoá,gloss_345be32b26ca45ad211d,vốn hóa,orthography
+với,gloss_f9a701a7de113b519be3,cùng với (giới từ),common_synonym
+xanh hoá,gloss_cf67292182a51f78575d,xanh hóa,orthography
+xe cứu hoả,gloss_3eb12eaa470812c87c78,xe cứu hỏa,orthography
+xe hơi,gloss_fa44c70412af01134b56,ô tô,dialect_synonym
+xe ô tô,gloss_fa44c70412af01134b56,ô tô,dialect_synonym
+xe ôtô,gloss_fa44c70412af01134b56,ô tô,dialect_synonym
+xin chào,gloss_c90db47f835c72d1f5f8,chào,common_synonym
+xoá bảng,gloss_02de5f2d47900b656f98,xóa bảng,orthography
+xoá mù,gloss_0b3c6631aaf325733a59,xóa mù,orthography
+xui xẻo / xui,gloss_9d6cfeedcdce76cd8257,xui,normalized_raw
+xác nhận,gloss_7e556b69483e457bde14,xác minh,common_synonym
+xóa bỏ,gloss_b74b7b56c5a1c52a4cb4,xoá bỏ,orthography
+xăng ti mét,gloss_d0da0f677a761ac6b639,xăng-ti-mét,normalized_raw
+xăng ti mét khối,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+xăng ti mét vuông,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+xăng-ti-mét (cm),gloss_d0da0f677a761ac6b639,xăng-ti-mét,normalized_raw
+xăng-ti-mét-khối,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+xăng-ti-mét-khối (cm3),gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,normalized_raw
+xăng-ti-mét-khối (cm<sup>3</sup>),gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,merged_source_video
+xăng-ti-mét-vuông,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+xăng-ti-mét-vuông (cm2),gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,normalized_raw
+xăng-ti-mét-vuông (cm<sup>2</sup>),gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,merged_source_video
+xăngtimét,gloss_d0da0f677a761ac6b639,xăng-ti-mét,hyphen_variant
+xăngtimét khối,gloss_3bf634694eefe31e8fd5,xăng-ti-mét khối,hyphen_variant
+xăngtimét vuông,gloss_5e4b83b57cdc4f278473,xăng-ti-mét vuông,hyphen_variant
+xử lí,gloss_2d61afc6da10cb827fb3,xử lý,orthography
+y éc xanh,gloss_ba1e3494e957c80f4bd4,y-éc-xanh,hyphen_variant
+yécxanh,gloss_ba1e3494e957c80f4bd4,y-éc-xanh,hyphen_variant
+yêu mến (yêu quý),gloss_eab7d51f53d41f21f493,yêu mến (yêu quí),orthography
+yêu quí,gloss_5b5c2f7a1f34f66b8720,yêu quý,orthography
+yêu qúy,gloss_5b5c2f7a1f34f66b8720,yêu quý,orthography
+áo đồng phục,gloss_6ba05829fc436a1f9ee0,đồng phục,merged_source_video
+âm vị (ngôn ngữ kí hiệu),gloss_76a1b88ab5f452147daa,âm vị (ngôn ngữ ký hiệu),orthography
+ê ti ô pi a,gloss_ce1659cea08b1af7fef4,ê-ti-ô-pi-a (nước ê-ti-ô-pi-a),country_short
+ê-ti-ô-pi-a,gloss_ce1659cea08b1af7fef4,ê-ti-ô-pi-a (nước ê-ti-ô-pi-a),country_short
+êtiôpia,gloss_ce1659cea08b1af7fef4,ê-ti-ô-pi-a (nước ê-ti-ô-pi-a),country_short
+í nghĩa,gloss_4433f64af54f55b9a6f8,ý nghĩa,orthography
+ích kỉ,gloss_892b01ba9a04a7af5fe4,ích kỷ,orthography
+ô lim píc,gloss_0e7e741b35419f77b25e,ô-lim-píc,hyphen_variant
+ôlimpíc,gloss_0e7e741b35419f77b25e,ô-lim-píc,hyphen_variant
+ông ấy,gloss_28c87d5de1b2600e29ec,ông,vsl_pronoun
+ôtô,gloss_fa44c70412af01134b56,ô tô,dialect_synonym
+đau buốt nhói ( bộ phận sinh dục),gloss_eb4c2022ee9ba489dc93,đau buốt nhói (bộ phận sinh dục),normalized_raw
+đau buốt nhói ( đầu),gloss_465bdae1244d6079d951,đau buốt nhói (đầu),normalized_raw
+đe doạ,gloss_f57e01121bed88db8356,đe dọa,orthography
+điều hoà,gloss_e1568ef5c147021d9bee,điều hòa,orthography
+đo nhịp tim (1),gloss_084383c59a805a3ebc17,đo nhịp tim,numbered_variant
+đo nhịp tim (2),gloss_084383c59a805a3ebc17,đo nhịp tim,numbered_variant
+đu bai (nước đu bai),gloss_3f0c99a33ac3dfa33a80,dubai,merged_source_video
+đàn tơ rưng,gloss_b7034e72fa5cf6f61e5c,đàn tơ-rưng,hyphen_variant
+đàn tơrưng,gloss_b7034e72fa5cf6f61e5c,đàn tơ-rưng,hyphen_variant
+đáng quí,gloss_3b36d163bf9d3d3a5130,đáng quý,orthography
+đáng qúy,gloss_3b36d163bf9d3d3a5130,đáng quý,orthography
+đâu,gloss_866f79a7d7a82688130d,ở đâu,vsl_question
+đói không,gloss_52413dd903cb58bad023,đói không?,vsl_question
+đô la,gloss_df58b8796e9cd56b42c2,ngoại tệ,common_synonym
+đôi giầy,gloss_aa39255e8535af63fa3d,đôi giày,orthography
+đôi/cặp,gloss_3daa3e73a2384e949b41,đôi,normalized_raw
+đông timor,gloss_ced6c467d61001554b00,đông timor (nước đông timor),country_short
+đúng không,gloss_5d6f18ef430793b5afa2,đúng không?,vsl_question
+đăng kí,gloss_0540d98e4e1c65e33f3e,đăng ký,orthography
+đường thủy,gloss_9d21899aba306b21a581,đường thuỷ,orthography
+đại uý,gloss_84574ad12cf095986743,đại úy,orthography
+đảo lí sơn,gloss_8c0474fcd2d387a391a2,đảo lý sơn,orthography
+đẹp không,gloss_237bd2d8d51ed2f427a5,đẹp không?,vsl_question
+đề ca mét,gloss_9d5c6ab5c7a0826982bd,đề-ca-mét,normalized_raw
+đề ca mét vuông,gloss_210925520d563d5edcbc,đề-ca-mét vuông,normalized_raw
+đề xi mét,gloss_f565334aaf3655cfe460,đề-xi-mét,normalized_raw
+đề xi mét khối,gloss_8802d8158951cfdc7157,đề-xi-mét khối,normalized_raw
+đề xi mét vuông,gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,normalized_raw
+đề-ca-mét (dam),gloss_9d5c6ab5c7a0826982bd,đề-ca-mét,normalized_raw
+đề-ca-mét vuông (dam2),gloss_210925520d563d5edcbc,đề-ca-mét vuông,normalized_raw
+đề-ca-mét vuông (dam<sup>2</sup>),gloss_210925520d563d5edcbc,đề-ca-mét vuông,merged_source_video
+đề-xi-mét (dm),gloss_f565334aaf3655cfe460,đề-xi-mét,normalized_raw
+đề-xi-mét khối (dm3),gloss_8802d8158951cfdc7157,đề-xi-mét khối,normalized_raw
+đề-xi-mét khối (dm<sup>3</sup>),gloss_8802d8158951cfdc7157,đề-xi-mét khối,merged_source_video
+đề-xi-mét vuông (dm2),gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,normalized_raw
+đề-xi-mét vuông (dm<sup>2</sup>),gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,merged_source_video
+đềcamét,gloss_9d5c6ab5c7a0826982bd,đề-ca-mét,hyphen_variant
+đềcamét vuông,gloss_210925520d563d5edcbc,đề-ca-mét vuông,hyphen_variant
+đềximét,gloss_f565334aaf3655cfe460,đề-xi-mét,hyphen_variant
+đềximét khối,gloss_8802d8158951cfdc7157,đề-xi-mét khối,hyphen_variant
+đềximét vuông,gloss_fdfd6348c880e868f53d,đề-xi-mét vuông,hyphen_variant
+đỉa,gloss_b9f554ec91e2f4056dd9,con đỉa,classifier_stripped
+địa lý,gloss_e745182c5e6c0bf1177e,địa lí,orthography
+đồ hoạ,gloss_3e142edb62c1989a220f,đồ họa,orthography
+động viên/khuyến khích,gloss_23b1bbcb046e9215f82e,động viên (khuyến khích),normalized_raw
+đột qụy,gloss_b2a6e4ef7c6b8a313a19,đột quỵ,orthography
+đứng đầu (hàng đầu),gloss_18c1752bf44dfefb4a52,đứng đầu,merged_source_video
+ước mơ / mơ ước,gloss_e4e08b0952bb38b251f1,ước mơ,normalized_raw
+ả rập (nước ả rập),gloss_481a5352dd773b06e4ed,ả rập,merged_source_video
+ếch,gloss_8f07737692b4e6c42112,con ếch,classifier_stripped
+ống dẫn trứng (1),gloss_0a54ea308c4317185a5d,ống dẫn trứng,numbered_variant
+ống dẫn trứng (2),gloss_0a54ea308c4317185a5d,ống dẫn trứng,numbered_variant
+ống dẫn trứng - vòi trứng,gloss_f547f54dd22b1a764aca,vòi trứng,normalized_raw
+ổ khoá,gloss_0b0802f660b7e736ca57,ổ khóa,orthography

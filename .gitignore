@@ -1,0 +1,30 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Model weights & HuggingFace caches (keep weights/README.md only)
+weights/*
+!weights/README.md
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+.hf_cache/
+
+# Local secrets & OS artifacts
+.env
+.env.*
+.DS_Store
+Thumbs.db
