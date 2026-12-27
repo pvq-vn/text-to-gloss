@@ -60,11 +60,11 @@ Module suy luận Python plug-and-play chuyển đổi câu **tiếng Việt →
 
 Kết quả thực đo trên tập kiểm thử độc lập **Test-300** (300 câu VSL held-out, NVIDIA A30, `batch_size=8`, cùng bật lớp OOV Fallback 4 tầng):
 
-| Thước đo (Test-300) | `u2b_fb` *(Mặc định — Offline BT+DPO)* | `u1b_fb` *(Tùy chọn — 2-Stage SFT)* | `b0` *(Mốc gốc không RAG/FB)* |
+| Thước đo (Test-300) | `u2b_fb` *(Mặc định — Offline BT+DPO)* | `u1b_fb` *(Tùy chọn — 2-Stage SFT)* | `b0*` *(Mốc gốc không RAG/FB)* |
 |---|---:|---:|---:|
 | **Token F1 (%)** ↑ | **83.33%** | 82.81% | 75.40% |
-| **BT-ROUGE-L (%)** *(bảo toàn nghĩa dịch ngược)* ↑ | **65.14%** | 63.23% | 65.97% |
-| **BT-chrF++** ↑ | **49.26** | 48.11 | 49.84 |
+| **BT-ROUGE-L (%)** *(bảo toàn nghĩa dịch ngược)* ↑ | **65.14%** | 63.23% | 65.97%\* |
+| **BT-chrF++** ↑ | **49.26** | 48.11 | 49.84\* |
 | **Gloss BLEU-4** ↑ | 31.01 | **31.67** | 27.34 |
 | **Gloss WER (%)** ↓ | 45.65% | **44.91%** | 50.65% |
 | **ROUGE-L (F1, %)** ↑ | 71.50% | **71.81%** | 65.97% |
@@ -73,6 +73,8 @@ Kết quả thực đo trên tập kiểm thử độc lập **Test-300** (300 c
 | **H11 Trap-Free Rate (%)** ↑ | **99.00%** | **99.00%** | 100.00% |
 | **Avg Latency (ms/câu)** ↓ | **332.49 ms** | 459.59 ms | 377.57 ms |
 | **Peak VRAM (GPU)** | **~3.33 GiB** *(3330.1 MiB)* | **~3.33 GiB** *(3330.1 MiB)* | ~2.88 GiB |
+
+*\*Lưu ý về `b0`: Điểm dịch ngược (`BT-ROUGE-L`, `BT-chrF++`) của `b0` cao giả tạo do mô hình giữ sát trật tự SVO tiếng Việt và chép thẳng 130 từ OOV không thực thi được (chỉ 67.67% câu hợp lệ kho đóng). Trong nhóm mô hình đạt 100% IN_VOCAB thực thi được, `u2b_fb` dẫn đầu toàn diện cả các chỉ số bảo toàn ngữ nghĩa dịch ngược lẫn Token F1.*
 
 **Khuyến nghị lựa chọn:**
 - **Chọn `u2b` (mặc định):** Khi tích hợp hệ thống dịch/render thực tế ưu tiên **bảo toàn ngữ nghĩa toàn câu** (`BT-ROUGE-L` cao hơn `+1.91%`, `Token F1` cao nhất `83.33%`, ít OOV gốc hơn trước Fallback: 5 vs 8 token/300 câu).
